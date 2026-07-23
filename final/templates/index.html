@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Dubbing Studio - Transform Videos into Any Language</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">🎬</span>
+                <span class="logo-text">DubAI Studio</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#try-it">Try It Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Transform Videos into
+                    <span class="gradient-text">Any Language</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI-powered video dubbing with natural voice synthesis and lip-sync technology.
+                    Break language barriers and reach global audiences instantly.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">AI</div>
+                        <div class="stat-label">Powered</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Automated</div>
+                    </div>
+                </div>
+                <a href="#try-it" class="cta-button">
+                    <span>Start Dubbing Now</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Everything you need for professional video dubbing</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎤</div>
+                    <h3 class="feature-title">AI Transcription</h3>
+                    <p class="feature-description">Advanced Whisper AI automatically transcribes speech from any video with high accuracy.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="feature-title">Multi-Language Translation</h3>
+                    <p class="feature-description">Powered by Meta's NLLB-200, translate content into 8+ languages seamlessly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗣️</div>
+                    <h3 class="feature-title">Natural Voice Synthesis</h3>
+                    <p class="feature-description">XTTS v2 creates natural-sounding voices that match the original speaker's tone.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👄</div>
+                    <h3 class="feature-title">Lip Synchronization</h3>
+                    <p class="feature-description">Optional VideoReTalking lip-sync syncs mouth motion with the new audio (Wav2Lip available via env).</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Fast Processing</h3>
+                    <p class="feature-description">Optimized pipeline processes videos quickly while maintaining quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title">High Quality Output</h3>
+                    <p class="feature-description">Professional-grade results with preserved video quality and crystal-clear audio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Simple process, powerful results</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Upload Your Video</h3>
+                        <p class="step-description">Upload any video file (MP4, AVI, MOV, etc.) up to 500MB</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">AI Transcribes</h3>
+                        <p class="step-description">Whisper AI extracts and transcribes all speech from your video</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Translate & Synthesize</h3>
+                        <p class="step-description">Text is translated and converted to natural speech in your chosen language</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Download Result</h3>
+                        <p class="step-description">Get your professionally dubbed video ready to share</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Try It Section -->
+    <section id="try-it" class="try-it">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Try It Now</h2>
+                <p class="section-subtitle">Upload your video and experience the magic</p>
+            </div>
+            <div class="upload-container">
+                <div class="upload-box" id="uploadBox">
+                    <div class="upload-icon">📹</div>
+                    <h3 class="upload-title">Drop your video here</h3>
+                    <p class="upload-subtitle">or click to browse</p>
+                    <input type="file" id="videoInput" accept="video/*" style="display: none;">
+                    <div class="upload-info">Supports: MP4, AVI, MOV, MKV, WebM (Max 500MB)</div>
+                </div>
+                <div class="upload-preview" id="uploadPreview" style="display: none;">
+                    <video id="previewVideo" controls></video>
+                    <div class="preview-info">
+                        <span id="previewFilename"></span>
+                        <button class="remove-btn" id="removeBtn">✕</button>
+                    </div>
+                </div>
+            </div>
+            <div class="controls-container" id="controlsContainer" style="display: none;">
+                <div class="control-group">
+                    <label for="targetLang" class="control-label">Target Language</label>
+                    <select id="targetLang" class="control-select">
+                        {% for lang in languages %}
+                        <option value="{{ lang }}" {% if lang == 'English' %}selected{% endif %}>{{ lang }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <button class="process-button" id="processBtn">
+                    <span class="btn-text">Start Dubbing</span>
+                    <span class="btn-loader" style="display: none;"></span>
+                </button>
+            </div>
+            <div class="progress-container" id="progressContainer" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText">Processing your video...</p>
+            </div>
+            <div class="result-container" id="resultContainer" style="display: none;">
+                <div class="result-success">
+                    <div class="success-icon">✅</div>
+                    <h3 class="result-title">Dubbing Complete!</h3>
+                    <p class="result-message" id="resultMessage">Your video has been successfully dubbed. Watch it below:</p>
+                    <div class="result-video-container">
+                        <video id="resultVideo" controls class="result-video">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="result-actions">
+                        <a id="downloadBtn" href="#" class="download-button" download>
+                            <span>Download Video</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 13V3M10 13L6 9M10 13L14 9M3 16H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <button class="reset-button" id="resetBtn">Dub Another Video</button>
+                    </div>
+                </div>
+            </div>
+            <div class="error-container" id="errorContainer" style="display: none;">
+                <div class="error-message" id="errorMessage"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎬</span>
+                    <span class="logo-text">DubAI Studio</span>
+                </div>
+                <p class="footer-text">Powered by Whisper, NLLB-200, XTTS v2, and VideoReTalking</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
+
